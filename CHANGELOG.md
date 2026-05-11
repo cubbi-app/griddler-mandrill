@@ -1,5 +1,10 @@
 ## master
 
+## 1.1.6
+* Allow nil SPF result to pass validation
+
+## 1.1.5
+
 ## 1.1.4
 * Add support for inline images. #27 and #29 [MicTech](https://github.com/MicTech)
 * Do not map non-existant to to bcc. #24
